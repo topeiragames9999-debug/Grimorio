@@ -18,6 +18,15 @@ public class MesaBlock extends Block {
         super(propriedades);
     }
 
+    private static final net.minecraft.world.phys.shapes.VoxelShape FORMA = net.minecraft.world.phys.shapes.Shapes.or(
+            Block.box(1, 0, 1, 15, 3, 15), Block.box(4, 3, 4, 12, 10, 12), Block.box(0, 10, 0, 16, 13, 16));
+
+    @Override
+    public net.minecraft.world.phys.shapes.VoxelShape getShape(BlockState state, net.minecraft.world.level.BlockGetter nivel,
+            BlockPos pos, net.minecraft.world.phys.shapes.CollisionContext contexto) {
+        return FORMA;
+    }
+
     @Override
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand mao, BlockHitResult hit) {
         if (!level.isClientSide) {

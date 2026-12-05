@@ -25,6 +25,24 @@ public final class Magias {
         salvo.put(CHAVE, magias);
     }
 
+    public static final int SLOTS = 5;
+
+    /** Indice da receita no slot, ou -1 se vazio (guardado como indice + 1). */
+    public static int equipada(Player player, int slot) {
+        return dados(player).getInt("grimorio_slot" + slot) - 1;
+    }
+
+    public static void equipar(Player player, int slot, int receita) {
+        for (int i = 0; i < SLOTS; i++) {
+            if (i != slot && receita >= 0 && equipada(player, i) == receita) dados(player).putInt("grimorio_slot" + i, 0);
+        }
+        dados(player).putInt("grimorio_slot" + slot, receita + 1);
+    }
+
+    public static boolean temGrimorioNaMao(Player player) {
+        return player.getMainHandItem().is(Grimorio.GRIMORIO.get()) || player.getOffhandItem().is(Grimorio.GRIMORIO.get());
+    }
+
     /** Um bit por receita, para enviar ao cliente. */
     public static int mascara(Player player) {
         int m = 0;

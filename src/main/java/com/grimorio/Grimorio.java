@@ -30,7 +30,7 @@ public class Grimorio {
     public static final DeferredRegister<CreativeModeTab> ABAS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
 
     public static final RegistryObject<Block> MESA = BLOCOS.register("mesa_grimorio",
-            () -> new MesaBlock(BlockBehaviour.Properties.copy(Blocks.CRAFTING_TABLE)));
+            () -> new MesaBlock(BlockBehaviour.Properties.copy(Blocks.CRAFTING_TABLE).noOcclusion().lightLevel(estado -> 7)));
 
     public static final Map<String, RegistryObject<Item>> ESSENCIAS = new LinkedHashMap<>();
     public static final RegistryObject<Item> ESSENCIA_MAGIA;
@@ -62,5 +62,7 @@ public class Grimorio {
         ITENS.register(bus);
         MENUS.register(bus);
         ABAS.register(bus);
+        Rede.registrar();
+        net.minecraftforge.fml.ModLoadingContext.get().registerConfig(net.minecraftforge.fml.config.ModConfig.Type.COMMON, Config.SPEC);
     }
 }

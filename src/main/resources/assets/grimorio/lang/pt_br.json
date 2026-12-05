@@ -50,5 +50,18 @@
   "magia.grimorio.time_stop": "Time Stop",
   "magia.grimorio.time_stop.desc": "Para o tempo ao redor.",
   "magia.grimorio.infinito": "Infinito",
-  "magia.grimorio.infinito.desc": "Defesa liga/desliga."
+  "magia.grimorio.infinito.desc": "Defesa liga/desliga.",
+  "key.categories.grimorio": "Grimório",
+  "key.grimorio.bag": "Abrir Bag de Magias",
+  "gui.grimorio.bag": "Bag de Magias",
+  "gui.grimorio.vazio": "vazio",
+  "gui.grimorio.dica": "Clique na magia e depois no slot.",
+  "gui.grimorio.dica2": "Botão direito no slot: remover.",
+  "msg.grimorio.recarga": "Recarregando: %ss",
+  "msg.grimorio.sem_grimorio": "Você precisa de um Grimório.",
+  "key.grimorio.slot1": "Magia 1",
+  "key.grimorio.slot2": "Magia 2",
+  "key.grimorio.slot3": "Magia 3",
+  "key.grimorio.slot4": "Magia 4",
+  "key.grimorio.slot5": "Magia 5"
 }

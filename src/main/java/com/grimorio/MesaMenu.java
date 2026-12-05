@@ -77,6 +77,7 @@ public class MesaMenu extends AbstractContainerMenu {
         player.sendSystemMessage(Component.translatable("msg.grimorio.aprendida",
                 Component.translatable("magia.grimorio." + receita.id())));
         broadcastChanges();
+        if (player instanceof net.minecraft.server.level.ServerPlayer sp) Rede.sincronizar(sp);
         return true;
     }
 

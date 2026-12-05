@@ -1,8 +1,139 @@
 {
-  "parent": "minecraft:block/cube_bottom_top",
+  "parent": "minecraft:block/block",
   "textures": {
-    "top": "grimorio:block/mesa_topo",
-    "side": "grimorio:block/mesa_lado",
-    "bottom": "grimorio:block/mesa_base"
-  }
+    "particle": "grimorio:block/mesa_lado",
+    "topo": "grimorio:block/mesa_topo",
+    "pedra": "grimorio:block/mesa_lado",
+    "pag": "grimorio:block/mesa_base"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        3,
+        15
+      ],
+      "faces": {
+        "up": {
+          "texture": "#pedra"
+        },
+        "down": {
+          "texture": "#pedra"
+        },
+        "north": {
+          "texture": "#pedra"
+        },
+        "south": {
+          "texture": "#pedra"
+        },
+        "east": {
+          "texture": "#pedra"
+        },
+        "west": {
+          "texture": "#pedra"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        3,
+        4
+      ],
+      "to": [
+        12,
+        10,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#pedra"
+        },
+        "down": {
+          "texture": "#pedra"
+        },
+        "north": {
+          "texture": "#pedra"
+        },
+        "south": {
+          "texture": "#pedra"
+        },
+        "east": {
+          "texture": "#pedra"
+        },
+        "west": {
+          "texture": "#pedra"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        10,
+        0
+      ],
+      "to": [
+        16,
+        13,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#topo"
+        },
+        "down": {
+          "texture": "#pedra"
+        },
+        "north": {
+          "texture": "#pedra"
+        },
+        "south": {
+          "texture": "#pedra"
+        },
+        "east": {
+          "texture": "#pedra"
+        },
+        "west": {
+          "texture": "#pedra"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        13,
+        4
+      ],
+      "to": [
+        13,
+        14,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#pag"
+        },
+        "down": {
+          "texture": "#pag"
+        },
+        "north": {
+          "texture": "#pag"
+        },
+        "south": {
+          "texture": "#pag"
+        },
+        "east": {
+          "texture": "#pag"
+        },
+        "west": {
+          "texture": "#pag"
+        }
+      }
+    }
+  ]
 }
