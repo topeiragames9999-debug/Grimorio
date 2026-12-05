@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "grimorio:block/mesa_topo",
+    "side": "grimorio:block/mesa_lado",
+    "bottom": "grimorio:block/mesa_base"
+  }
+}
